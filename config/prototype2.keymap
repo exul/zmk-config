@@ -58,7 +58,7 @@
         meta_layer {
             label = "Meta";
             bindings = <
-    &tog META           &trans              &trans              &kp RET             &trans              &kp BKSP                                &kp BKSP            &trans              &kp ESC             &trans              &trans              &tog META
+    &tog META           &trans              &kp RET             &trans              &trans              &kp BKSP                                &kp BKSP            &trans              &trans              &kp ESC             &trans              &tog META
     &trans              &kp LGUI            &kp LALT            &trans              &kp LSHFT           &trans                                  &trans              &kp RSHFT           &trans              &kp LALT            &kp RGUI            &trans
     &trans              &trans              &trans              &mo FUNC            &mo NAVNUM          &trans                                  &trans              &mo NAVNUM          &mo FUNC            &trans              &trans              &trans
                                                                                     &trans              &trans                                  &trans              &trans
