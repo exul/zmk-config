@@ -71,7 +71,7 @@
     &kp CARET           &kp EXCL            &kp LT              &kp EQUAL           &kp GT              &kp PIPE                                &kp AMPS            &kp FSLH            &kp RA(P)           &kp RA(Y)           &kp BSLH            &kp TILDE
     &trans              &kp COLON           &kp LPAR            &kp MINUS           &kp RPAR            &kp UNDER                               &kp QMARK           &kp LBRC            &kp RA(Q)           &kp RBRC            &kp DQT             &trans
     &trans              &kp SEMI            &kp LBKT            &kp COMMA           &kp RBKT            &kp HASH                                &kp AT              &kp DLLR            &kp COMMA           &kp PRCNT           &kp GRAVE           &trans
-                                                                                    &kp DEL             &trans                                  &trans              &kp DEL
+                                                                                    &trans              &trans                                  &trans              &trans
             >;
         };
 
@@ -91,7 +91,7 @@
     &tog FUNC           &trans              &trans              &kp UP              &msc SCRL_UP        &kp BKSP                                &kp C_VOL_UP        &kp F9              &kp F10             &kp F11             &kp F12             &tog FUNC
     &kp LEFT            &kp LGUI            &kp LALT            &kp DOWN            &kp LSHFT           &kp RIGHT                               &kp C_MUTE          &kp F5              &kp F6              &kp F7              &kp F8              &to GAMING
     &kp C_AC_BACK       &trans              &trans              &trans              &msc SCRL_DOWN      &kp C_AC_FORWARD                        &kp C_VOL_DN        &kp F1              &kp F2              &kp F3              &kp F4              &trans
-                                                                                    &kp SPC             &trans                                  &trans              &kp SPC
+                                                                                    &kp DEL             &trans                                  &trans              &kp DEL
             >;
         };
 
